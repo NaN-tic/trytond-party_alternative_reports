@@ -49,3 +49,7 @@ msgstr "Informe alternatiu del tercer"
 msgctxt "view:party.alternative_report:"
 msgid "Alternative Report"
 msgstr "Informe alternatiu"
+
+msgctxt "model:party.alternative_report,string:"
+msgid "Party Alternative Report"
+msgstr "Informe alternatiu del tercer"
